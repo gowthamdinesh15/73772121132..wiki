@@ -16,6 +16,17 @@ c.	Install the package called tree
 
 
 4.	Document all the steps with screenshots in GitHub Wiki 1M
+Q8: Dev.to Post: 4M
+1.	Create an account in Dev.to website. 1M
+2.	Create a public post in the same website for the given tool with the given template: 3M
+a.	Programming Language used to create that tool
+b.	Parent Company of that tool
+c.	Tool Overview: Purpose and Functionality
+d.	Logo of that tool
+e.	Whether it is open source or paid one
+
+
+
 Q2: Containerization and Orchestration | Docker 7M
 1.	Download and install Docker in the Ubuntu VM 1M
 ![Screenshot (4)](https://github.com/gowthamdinesh15/73772121132./assets/153380294/58b7bf86-a124-4e1c-8156-c8cc76928eeb)
@@ -66,6 +77,12 @@ Q5: Poster Designing and Presentation: 9M
 2.	Please feel free to use any tool by your own. 
 3.	This should be printed in an A3 Sheet.
 4.	This is a not a group project.
-Deliverables: 
-•	Poster soft copy
-•	Poster hard copy (A3 Sheet)
+Q8: Dev.to Post: 4M
+1.	Create an account in Dev.to website. 1M
+2.	Create a public post in the same website for the given tool with the given template: 3M
+a.	Programming Language used to create that tool
+b.	Parent Company of that tool
+c.	Tool Overview: Purpose and Functionality
+d.	Logo of that tool
+e.	Whether it is open source or paid one
+https://dev.to/gowthamdinesh15/junit-602
